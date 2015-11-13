@@ -1,4 +1,3 @@
-# Scope Train
 ## Purpose
 The purpose of this Scope train document is to nut out features and functionality we'd like to have for the initial build.
 
